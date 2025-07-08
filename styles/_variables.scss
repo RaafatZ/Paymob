@@ -1,0 +1,80 @@
+$desktop-design-viewport: 1440px;
+$mobile-design-viewport: 320px;
+$desktop-design-height: 768px;
+
+$body-font-poppins-reg: 'poppins-reg';
+$body-font-poppins-semiBold: 'poppins-semiBold';
+$body-font-poppins-bold: 'poppins-bold';
+$body-font-poppins-extraBold: 'poppins-extraBold';
+
+$body-font-cairo: 'cairo-reg';
+$body-font-cairo-semiBold: 'cairo-semiBold';
+$body-font-cairo-bold: 'cairo-bold';
+$body-font-cairo-extraBold: 'poppins-extraBold';
+
+/* Colors */
+$brandLightColor: #ffffff;
+$brandDarkColor: #000000;
+$brandLightDarkColor: #434343;
+$brandShadowColor: #0000001a;
+
+$brandPrimary50: #fbf3f4;
+$brandPrimary100: #f99aa4;
+$brandPrimary200: #f76776;
+$brandPrimary300: #f43449;
+$brandPrimary400: #e60d24;
+$brandPrimary500: #b30a1c;
+$brandPrimary600: #8f0816;
+$brandPrimary700: #6b0611;
+$brandPrimary800: #48040b;
+$brandPrimary900: #240206;
+
+$brandNeutral50: #f8f9fa;
+$brandNeutral100: #f1f3f5;
+$brandNeutral200: #e9ecef;
+$brandNeutral300: #dee2e6;
+$brandNeutral400: #ced4da;
+$brandNeutral500: #adb5bd;
+$brandNeutral600: #868e96;
+$brandNeutral700: #495057;
+$brandNeutral800: #343a40;
+$brandNeutral900: #212529;
+
+$brandSuccess50: #ecfdf5;
+$brandSuccess100: #d1fae5;
+$brandSuccess200: #a7f3d0;
+$brandSuccess300: #6ee7b7;
+$brandSuccess400: #34d399;
+$brandSuccess500: #10b981;
+$brandSuccess600: #059669;
+$brandSuccess700: #047857;
+$brandSuccess800: #065f46;
+$brandSuccess900: #064e3b;
+
+$brandWarning50: #fffbeb;
+$brandWarning100: #fef3c7;
+$brandWarning200: #fde68a;
+$brandWarning300: #fcd34d;
+$brandWarning400: #fbbf24;
+$brandWarning500: #f59e0b;
+$brandWarning600: #d97706;
+$brandWarning700: #b45309;
+$brandWarning800: #92400e;
+$brandWarning900: #78350f;
+
+$brandError50: #fef2f2;
+$brandError100: #fee2e2;
+$brandError200: #fecaca;
+$brandError300: #fca5a5;
+$brandError400: #f87171;
+$brandError500: #ef4444;
+$brandError600: #dc2626;
+$brandError700: #b91c1c;
+$brandError800: #991b1b;
+$brandError900: #7f1d1d;
+
+$layerGradinat: linear-gradient(
+  90deg,
+  rgba(21, 21, 21, 0.8) 0%,
+  rgba(21, 21, 21, 0.12) 100%
+);
