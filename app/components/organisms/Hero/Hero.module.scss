@@ -1,0 +1,111 @@
+@import "styles/all";
+
+.container {
+    @include container;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80svh;
+    flex-wrap: wrap;
+
+    .heroHeader {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: clamp(1rem, 2vw, 1.5rem);
+
+        h1 {
+            display: flex;
+            flex-direction: column;
+            font-size: clamp(2rem, 4vw, 3.125rem);
+            font-weight: 600;
+            line-height: 1.2;
+
+            span {
+                color: $paymobPrimaryColors;
+            }
+        }
+
+        .heroHeaderContant {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: clamp(1rem, 2vw, 1.5rem);
+
+            p {
+                font-size: clamp(0.95rem, 1.2vw, 1rem);
+                line-height: 1.5;
+                max-width: 60ch;
+            }
+
+            .heroHeaderButton {
+                display: flex;
+                gap: 1rem;
+                flex-wrap: wrap;
+            }
+        }
+    }
+
+    .heroImageFrame {
+        max-width: 520px;
+
+
+        img {
+            width: 100%;
+            display: block;
+            object-fit: contain;
+        }
+    }
+
+    .pin {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+
+        h3 {
+            color: $paymobPrimaryColors;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+    }
+}
+
+@include tablet {
+    .container {
+        flex-direction: column;
+        text-align: center;
+
+        .heroHeader {
+            align-items: center;
+        }
+
+        .pin {
+            display: none;
+        }
+    }
+}
+
+@include mobile {
+    .container {
+        padding: 1rem 0rem;
+        gap: 15px;
+
+        .pin {
+            display: none;
+        }
+
+        .heroHeader {
+
+            .heroHeaderButton {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    }
+}

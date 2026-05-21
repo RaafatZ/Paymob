@@ -1,0 +1,28 @@
+@import "styles/all";
+
+.cloud {
+  position: absolute;
+  width: 185px;
+  height: 36px;
+  margin-bottom: 2rem;
+  transform: translateX(-40%);
+  animation: moveClouds 15s linear infinite;
+  @include mobile {
+    width: 115px;
+    height: 22px;
+    animation-duration: 60s;
+    animation: none;
+  }
+}
+
+@keyframes moveClouds {
+  0% {
+    transform: translateX(40%);
+  }
+  50% {
+    transform: translateX(-20%);
+  }
+  100% {
+    transform: translateX(40%);
+  }
+}

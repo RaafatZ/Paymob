@@ -1,0 +1,210 @@
+@import "styles/all";
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 1rem;
+  padding-bottom: 2rem;
+  gap: 20px;
+  overflow: hidden;
+
+  .Header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+    h2 {
+      font-size: 2.3rem;
+      font-weight: 600;
+      line-height: 120%;
+      letter-spacing: -2%;
+
+      span {
+        color: $paymobPrimaryColors;
+      }
+    }
+
+    p {
+      color: $brandLightDarkColor;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 140%;
+    }
+  }
+
+  .framesWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+
+    .mobileWrapper {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-right: -7rem;
+      margin-top: 10rem;
+
+      .imgs {
+        position: relative;
+
+        .mobileImage {
+          width: 316px;
+          height: 527px;
+        }
+
+        .dotLine {
+          position: absolute;
+          bottom: 60%;
+          left: 2%;
+          transform: scale(1.2);
+        }
+      }
+
+      .line {
+        position: absolute;
+        bottom: 0;
+        height: 75px;
+        background: #99ffe4;
+        transform: translateY(-50%) rotate(-13.91deg);
+        transform-origin: left center;
+        z-index: -1;
+      }
+
+      .iconWrapper {
+        display: flex;
+        position: absolute;
+        left: 99%;
+        transform: translateY(-5px) rotate(8deg);
+        z-index: -1;
+
+        .icon {
+          position: absolute;
+          transform: translateX(1rem);
+          width: 73px;
+          height: 75px;
+        }
+
+        .iconColor {
+          position: absolute;
+          transform: translateX(5px);
+          width: 38px;
+          height: 79px;
+        }
+      }
+
+      p {
+        margin-top: -2rem;
+      }
+    }
+
+    .tabletWrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 200%;
+
+      .imgs {
+        position: relative;
+
+        .tablet {
+          width: 694px;
+          height: 562px;
+        }
+
+        .dotLine1 {
+          position: absolute;
+          bottom: 77%;
+          left: 17%;
+          transform: scale(1.3);
+        }
+
+        .dotLine2 {
+          position: absolute;
+          bottom: 30%;
+          left: 82%;
+        }
+      }
+
+      p {
+        margin-top: -2rem;
+      }
+    }
+  }
+
+  @include mobile {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    .framesWrapper {
+      flex-wrap: wrap-reverse;
+
+      .tabletWrapper {
+        .imgs {
+          .tablet {
+            width: 100%;
+            height: 100%;
+          }
+        }
+      }
+
+      .mobileWrapper {
+        margin-right: 0;
+        margin-top: 0;
+
+
+
+        .line {
+          position: absolute;
+          bottom: 0;
+          height: 50px;
+          right: -5%;
+          transform: translateY(-200%) rotate(-13.91deg);
+          transform-origin: left center;
+          z-index: -1;
+        }
+
+        .iconWrapper {
+          display: flex;
+          position: absolute;
+          left: 98%;
+          transform: translateY(-5px) rotate(8deg);
+          z-index: -1;
+
+          .icon {
+            position: absolute;
+            transform: translateX(0);
+            width: 51px;
+            height: 54px;
+          }
+
+          .iconColor {
+            position: absolute;
+            transform: translateX(-7px);
+            width: 26px;
+            height: 55px;
+          }
+        }
+
+        .imgs {
+          .mobileImage {
+            width: 80%;
+            height: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+.specialLink {
+  color: $paymobPrimaryColors;
+  text-decoration: underline;
+  font-weight: 600;
+}

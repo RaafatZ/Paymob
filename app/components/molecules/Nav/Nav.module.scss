@@ -1,0 +1,18 @@
+@import "styles/all";
+
+.container {
+    @include container;
+    display: flex;
+    align-items: center;
+    padding: 16px 0;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    ul {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+}

@@ -1,0 +1,48 @@
+@import "styles/all";
+
+.Container {
+  display: flex;
+  width: 100%;
+  height: fit-content;
+  background-color: $paymobDarkBlue;
+
+  .FeaturesWrapper {
+    display: flex;
+    @include container;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: $paymobDarkBlue;
+    padding: 10rem 0rem;
+    margin: 0 auto;
+
+    .FeaturesTitle {
+      display: flex;
+      flex-direction: column;
+      color: white;
+      font-size: 38px;
+      line-height: 120%;
+      font-weight: 600;
+      margin-bottom: 3.5rem;
+    }
+
+    .cardsWrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 5rem;
+    }
+  }
+
+  @include mobile {
+    .FeaturesWrapper {
+      margin-left: 1rem;
+
+    }
+
+    .cardsWrapper {
+      display: flex;
+      justify-content: center !important;
+    }
+  }
+}

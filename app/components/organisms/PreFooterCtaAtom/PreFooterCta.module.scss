@@ -1,0 +1,64 @@
+@import "styles/all";
+.container {
+  position: relative;
+  background: #99ffe4;
+  .Wrapper {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0rem;
+    @include container;
+    .content {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      .CTAWrapper {
+        display: flex;
+        gap: 16px;
+      }
+      h1 {
+        font-size: 50px;
+        font-weight: 600;
+        display: flex;
+        flex-direction: column;
+        color: $paymobPrimaryColors;
+        span {
+          color: black;
+        }
+      }
+    }
+    .CombinedImage {
+      animation: move 5s linear infinite;
+    }
+  }
+
+  @include mobile {
+    .Wrapper {
+      justify-content: center;
+      padding: 4rem 0rem;
+      .content {
+        justify-content: center;
+        h1 {
+          font-size: 34px;
+        }
+      }
+      .CTAWrapper {
+        flex-direction: column;
+      }
+    }
+  }
+}
+@keyframes move {
+  0% {
+    transform: translateY(0%);
+  }
+  50% {
+    transform: translateY(-5%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}

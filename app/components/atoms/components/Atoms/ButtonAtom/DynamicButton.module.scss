@@ -1,0 +1,59 @@
+@import "styles/all";
+
+.signUpContainer {
+    position: relative;
+    width: 140px;
+    height: 40px;
+    overflow: hidden;
+    transition: all 0.3s ease-in;
+    border-radius: 8px;
+    outline: none;
+    background: #000;
+
+    /* Inner buttons */
+    .lightSignUp,
+    .darkSignUp {
+        width: 100%;
+        height: 100%;
+        font-size: 1rem;
+        position: absolute;
+        left: 0;
+        border-radius: 8px;
+        padding: 12px 0;
+        gap: 10px;
+        outline: none;
+    }
+
+    .lightSignUp {
+        background-color: $brandLightColor;
+        color: $paymobPrimaryColors;
+        border: 1px solid $paymobPrimaryColors;
+        transition: all 0.2s ease;
+        transition-delay: 50ms;
+    }
+
+    .darkSignUp {
+        background-color: $brandDarkColor;
+        color: $brandLightColor;
+        border: 1px solid $brandDarkColor;
+        transform: translateY(50px);
+        transition: all 0.3s ease;
+        z-index: 1;
+    }
+
+    &:hover {
+        .lightSignUp {
+            transform: translateY(-50px);
+        }
+
+        .darkSignUp {
+            transform: translateY(0);
+        }
+    }
+}
+
+@include mobile {
+    .signUpContainer {
+        width: 100%;
+    }
+}

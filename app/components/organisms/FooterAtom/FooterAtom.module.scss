@@ -1,0 +1,312 @@
+@import "styles/all";
+
+/* ==============================
+   Footer Main Container
+   ============================== */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+  background: $paymobPrimaryColors;
+  gap: 32px;
+
+  /* ==============================
+     Top Wrapper (Image + Content)
+     ============================== */
+  .Wrapper {
+    @include container;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: clamp(1rem, 10vw, 8rem);
+    flex-wrap: wrap;
+
+    /* ==============================
+       Left Side Image & Language
+       ============================== */
+    .ImageDiv {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      position: relative;
+      bottom: 15%;
+      flex: 0 1 35%;
+
+      .footerImage {
+        width: 435px;
+        height: 556px;
+      }
+
+      /* Language & Country Selector */
+      .language {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        span {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+
+          h1 {
+            color: white;
+            font-size: 16px;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+
+    /* ==============================
+       Right Side Content (Links)
+       ============================== */
+    .contentWapper {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: 48px 32px;
+      flex: 1;
+
+      /* Make first list span full width */
+      .ListMain {
+        grid-column: 1 / -1;
+      }
+
+      /* ==============================
+         List Block
+         ============================== */
+      .List {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        list-style: none;
+
+        /* Section Title */
+        .Content {
+          h1 {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 140%;
+            color: #8DAEFF;
+          }
+        }
+
+        /* Categories Wrapper */
+        .listWrapper {
+          display: flex;
+          flex-direction: column;
+
+          .category {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            .title h2 {
+              font-size: 14px;
+              font-weight: 400;
+              line-height: 150%;
+              color: #06FFC3;
+            }
+          }
+
+          /* Links List */
+          .List {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            li {
+              font-size: 16px;
+              font-weight: 400;
+              line-height: 140%;
+              color: white;
+            }
+          }
+        }
+
+        /* ==============================
+           Product Style (Special Layout)
+           ============================== */
+        .productStyle {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 32px;
+
+          /* First category takes full row */
+          .firstCategory {
+            grid-column: 1 / -1;
+
+            .List {
+              display: grid;
+              grid-template-columns: repeat(3, 1fr);
+              row-gap: 10px;
+            }
+          }
+        }
+      }
+
+      /* ==============================
+         Download App Section
+         ============================== */
+      .download {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        h1 {
+          font-size: 16px;
+          font-weight: 600;
+          color: #8DAEFF;
+        }
+
+        .downloadImages {
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
+        }
+
+        .socialIcons {
+          display: flex;
+          gap: 16px;
+        }
+      }
+    }
+  }
+
+  /* ==============================
+     Footer Bottom (Copyright)
+     ============================== */
+  .copyRight {
+    @include container;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: white;
+
+    div {
+      display: flex;
+      gap: 14px;
+
+      a {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .mobileDownload {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    @include container;
+
+    h1 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #8DAEFF;
+    }
+
+    .download {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .downloadImages {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        justify-content: space-between;
+        gap: 77px;
+      }
+    }
+  }
+
+  .mobileLang {
+    @include container;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .language {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+
+      span {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        h1 {
+          color: white;
+          font-size: 16px;
+          font-weight: 400;
+        }
+      }
+    }
+
+    .socialIcons {
+      display: flex;
+      gap: 35px;
+    }
+  }
+
+  @include mobile {
+    height: max-content;
+    text-wrap: nowrap;
+
+    .Wrapper {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      .ImageDiv {
+        flex: none;
+        align-items: flex-start;
+
+
+        .footerImage {
+          width: 228px;
+          height: 293px;
+        }
+      }
+
+
+
+      .contentWapper {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        gap: 24px 12px;
+        align-items: start;
+
+        .List {
+
+          .Content {}
+
+          .listWrapper {}
+
+          .productStyle {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+
+            .firstCategory {
+              .List {
+                grid-template-columns: repeat(2, 1fr);
+              }
+            }
+          }
+        }
+      }
+
+
+    }
+
+    .copyRight {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+  }
+}

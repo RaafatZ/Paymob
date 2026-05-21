@@ -1,23 +1,30 @@
 @import 'variables';
 @import 'functions';
 
+@mixin desktop-xl {
+  @media (min-width: 1600px) {
+    @content;
+  }
+}
+
 @mixin desktop {
-  @media screen and (min-width: 768px) {
+  @media (min-width: 1024px) and (max-width: 1599px) {
     @content;
   }
 }
 
 @mixin tablet {
-  @media screen and (max-width: 1023px) {
+  @media (min-width: 768px) and (max-width: 1023px) {
     @content;
   }
 }
 
 @mixin mobile {
-  @media screen and (max-width: 767px) {
+  @media (max-width: 767px) {
     @content;
   }
 }
+
 
 @mixin font($size, $weight) {
   font-size: $size !important;

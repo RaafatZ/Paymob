@@ -1,0 +1,196 @@
+@import "styles/all";
+
+/* ================= Nav Link ================= */
+.NavLinkItem {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    padding: 10px 12px;
+    gap: 10px;
+
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 140%;
+
+    transition: all 0.3s ease;
+    text-wrap: nowrap;
+
+    h1 {
+        font-size: 1.5rem;
+        padding: 8px 12px;
+    }
+
+    .arrow {
+        transform: rotate(180deg);
+        transition: all 0.3s ease;
+    }
+
+    &:hover {
+        color: $paymobPrimaryColors;
+        background-color: $brandGrayHoverColor;
+
+        .arrow {
+            transform: rotate(0deg);
+            transition: all 0.4s;
+        }
+    }
+}
+
+/* ================= Popover ================= */
+.popOver {
+    & :global(.ant-popover-inner) {
+        display: flex;
+        border-radius: 24px;
+        padding: 3rem 2.5rem;
+
+        .popWrapper {
+            display: flex;
+            gap: 40px;
+
+            .popContent {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                flex: 1;
+
+                h2 {
+                    font-size: 1.5rem;
+                    line-height: 135%;
+                }
+
+                p {
+                    color: $brandTextColor;
+                    font-size: 1.2rem;
+                    line-height: 140%;
+                }
+            }
+
+            .listWrapper {
+                flex: 2;
+                display: flex;
+                justify-content: center;
+                gap: 4rem;
+
+                .category {
+                    display: flex;
+                    flex-direction: column;
+
+                    .title {
+                        display: flex;
+                        gap: 10px;
+
+                        h3 {
+                            color: #666666;
+                            line-height: 140%;
+                            margin-bottom: 1rem;
+                        }
+                    }
+
+                    .popList {
+                        list-style: none;
+
+                        li {
+                            a {
+                                display: flex;
+                                align-items: center;
+                                font-size: 1.2rem;
+                                font-weight: 600;
+
+                                .RightArrow {
+                                    display: inline-block;
+                                    margin-left: 8px;
+                                    opacity: 0;
+                                    transform: translateX(-5px);
+                                    transition: all 0.3s ease;
+                                }
+
+                                &:hover {
+                                    color: $paymobDarkBlue;
+
+                                    .RightArrow {
+                                        opacity: 1;
+                                        transform: translateX(0);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .productStyle {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+                grid-column-gap: 20px;
+                grid-row-gap: 40px;
+
+                .firstCategory {
+                    grid-area: 1 / 1 / 2 / 4;
+
+                    .title {
+                        display: flex;
+                        align-items: center;
+                        margin-bottom: 1rem;
+
+                        h3 {
+                            margin: 0;
+                        }
+                    }
+
+                    .popList {
+                        display: grid;
+                        grid-template-columns: repeat(3, 1fr);
+                        gap: 1rem;
+                    }
+                }
+
+                .otherCategory {
+                    display: flex;
+
+                    .title {
+                        display: flex;
+                        align-items: center;
+                        margin-bottom: 1rem;
+
+                        h3 {
+                            margin: 0;
+                        }
+                    }
+
+                    .popList {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 1rem;
+                    }
+                }
+            }
+        }
+    }
+
+    & :global(.ant-popover-arrow) {
+        transform: scale(2);
+        border-radius: 24px;
+    }
+}
+
+/* ================= Desktop tweak ================= */
+@include desktop {
+    .NavLinkItem {
+        font-size: 0.95rem;
+        padding: 8px 10px;
+
+        h1 {
+            font-size: 1.35rem;
+            padding: 6px 10px;
+        }
+    }
+
+    .popOver {
+        & :global(.ant-popover-inner) {
+            padding: 2.5rem 2rem;
+        }
+    }
+}

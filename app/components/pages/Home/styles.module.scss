@@ -1,3 +1,6 @@
+@import "styles/all";
+
 .container {
-    background-color: red;
+    display: flex;
+    flex-direction: column;
 }

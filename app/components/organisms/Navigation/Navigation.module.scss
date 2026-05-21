@@ -1,0 +1,26 @@
+@import "styles/all";
+
+.container {
+
+    .announcement {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: $paymobPrimaryColors;
+        color: white;
+        padding: 4px 64px;
+        width: 100%;
+        text-wrap: nowrap;
+
+        p {
+            line-height: 150%;
+            font-weight: 400;
+        }
+
+        a {
+            text-decoration: underline;
+            font-weight: 500;
+        }
+    }
+}

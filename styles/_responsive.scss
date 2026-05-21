@@ -3,6 +3,7 @@
 $base-height: 900;
 $base-width: 1440;
 $max-additional-size: 5;
+
 // for responsive widths, heights, paddings, margins
 // padding: vw(20px)
 @function vw($size) {
@@ -25,13 +26,11 @@ $max-additional-size: 5;
 @mixin font-size($size, $maxSize: 100px) {
   font-size: resize($size, $maxSize);
 
-  @if resize($size, $maxSize) == $maxSize {
+  @if resize($size, $maxSize)==$maxSize {
     font-size: $maxSize;
-    // You can add additional styles or handle as needed when max size is reached
   }
 }
 
-// @incldue center();
 @mixin center {
   position: absolute;
   top: 50%;
@@ -40,12 +39,13 @@ $max-additional-size: 5;
 }
 
 @mixin container {
-  margin-inline: vw(120px);
+  margin-inline: clamp(vw(16px), vw(120px), vw(120px));
 
   @media screen and (max-width: 992px) {
     margin-inline: max(vw(16px), 16px);
   }
 }
+
 
 @mixin container2x {
   margin-inline: vw(140px);
